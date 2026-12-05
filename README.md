@@ -18,7 +18,7 @@
 
 ## 🚀 Current Project
 
-🪟 Currently developing [ilyOS](https://github.com/ilymaiki/ilyOS), an open-source AME Wizard Playbook focused on Windows customization and optimization.
+🪟 Currently developing [ilyOS](https://github.com/daninvv/ilyOS), an open-source AME Wizard Playbook focused on Windows customization and optimization.
 
 ## 📫 Contact
 
