@@ -1,5 +1,5 @@
 
-# Hey, I'm Dani! 👋
+# Yep, I'm Dani :p
 
 🎓 **2nd-year Web Application Development (2DAW) student** from Spain, interested in full-stack development and artificial intelligence.
 
